@@ -1,0 +1,30 @@
+@"
+# Maven
+target/
+*.log
+*.lock
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Allure
+allure-results/
+allure-report/
+.allure/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Drivers
+geckodriver.exe
+
+# Python
+.venv/
+__pycache__/
+"@ | Out-File -FilePath ".gitignore" -Encoding UTF8
